@@ -1,0 +1,7 @@
+company_name,email,phone_number
+Acme Corp,hello@acme.test,+1 (555) 111-2222
+Acme Corp,hello@acme.test,+1 (555) 111-2222
+Globex,contact@globex.test,5559998888
+Initech,info@initech.test,5557776666
+,missing-company@invalid,123
+Bad Email Co,not-an-email,5550001111
