@@ -20,6 +20,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::put('/clients/{client}', [ClientController::class, 'update']);
     Route::delete('/clients/{client}', [ClientController::class, 'destroy']);
 
+    Route::get('/imports', [ImportController::class, 'index']);
     Route::post('/clients/import', [ImportController::class, 'store']);
     Route::get('/imports/{import}/status', [ImportController::class, 'status']);
 });
